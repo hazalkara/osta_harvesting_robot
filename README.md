@@ -187,8 +187,6 @@ Operatör, masaüstü yer istasyonu ve mobil uygulama üzerinden kara aracını 
 
 Bu proje, TÜBİTAK TEYDEB 1501 Sanayi Ar-Ge Projeleri Destekleme Programı kapsamında desteklenmiştir.
 
-## Ekip
+**[Hazal Kara](https://github.com/hazalkara)**
 
-| Ekip üyesi | Sorumluluk alanları |
-|---|---|
-| **[Hazal Kara](https://github.com/hazalkara)** | Robot kol kinematik kalibrasyonu ve AprilTag ile konum kalibrasyonu; görüntü işleme (ürün tespiti, stereo görüş); elektronik kartların tasarımı ve programlanması |
+Görev alanları: robot kol kinematik kalibrasyonu ve AprilTag ile konum kalibrasyonu · görüntü işleme (ürün tespiti, stereo görüş) · elektronik kartların tasarımı ve programlanması
